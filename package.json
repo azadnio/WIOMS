@@ -1,0 +1,10 @@
+{
+  "name": "wioms",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "start:backend": "npm --prefix backend start",
+    "start:backend:dev": "npm --prefix backend run start:dev",
+    "start:ui": "npm --prefix ui start"
+  }
+}
